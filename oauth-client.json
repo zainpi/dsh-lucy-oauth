@@ -1,0 +1,16 @@
+{
+    "client_id":  "https://zainpi.github.io/dsh-lucy-oauth/oauth-client.json",
+    "client_name":  "DSH Lucy Studio",
+    "client_uri":  "https://github.com/zainpi",
+    "redirect_uris":  [
+                          "http://127.0.0.1:8794/callback"
+                      ],
+    "grant_types":  [
+                        "authorization_code",
+                        "refresh_token"
+                    ],
+    "response_types":  [
+                           "code"
+                       ],
+    "token_endpoint_auth_method":  "none"
+}
