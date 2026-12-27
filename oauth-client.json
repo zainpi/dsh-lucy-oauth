@@ -1,5 +1,5 @@
 {
-    "client_id":  "https://zainpi.github.io/dsh-lucy-oauth/oauth-client.json",
+    "client_id":  "https://cdn.jsdelivr.net/gh/zainpi/dsh-lucy-oauth@main/oauth-client.json",
     "client_name":  "DSH Lucy Studio",
     "client_uri":  "https://github.com/zainpi",
     "redirect_uris":  [
